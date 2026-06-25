@@ -9,7 +9,7 @@
 
 ```
 data/                          # 数据文件
-├── 01_genomics/               # 基因组学: VCF, BED, FASTA, PLINK
+├── 01_genomics/               # 基因组学: VCF, BED, FASTA, PLINK, narrowPeak
 ├── 02_epigenetics/            # 表观遗传学: 甲基化矩阵, narrowPeak, bedGraph, CpG岛
 ├── 03_transcriptomics/        # 转录组学: 计数矩阵, FPKM, GEO格式, 样本元数据
 ├── 04_proteomics/             # 蛋白组学: 表达矩阵, MaxQuant proteinGroups, 样本元数据
@@ -45,19 +45,21 @@ scripts/                        # 数据下载与分析脚本
 
 ## 数据格式速查
 
+> 单细胞转录组学和空间转录组学是转录组学的子领域，无独立数据目录，格式文档见 `docs/formats/10_single_cell_spatial_formats.md`。
+
 | 领域 | 核心格式 | 文件示例 | 数据来源 |
 |------|---------|---------|---------|
-| 基因组学 | VCF, BED, FASTA, PLINK | `basic.vcf`, `chr22_20samples.bed/.bim/.fam`, `human_genes_cdna.fa` | 1000 Genomes, Ensembl, NCBI GenBank, bio-data-zoo |
-| 表观遗传学 | narrowPeak, Methylation Matrix, CpG Islands | `CTCF_GM12878.narrowPeak.gz`, `GSE50498_series_matrix.txt.gz` | ENCODE, GEO, UCSC |
-| 转录组学 | Count Matrix, GEO Series | `GSE152075_raw_counts.txt.gz` (494样本) | GEO (COVID-19) |
-| 单细胞转录组学 | Cell Ranger MEX, h5ad, Seurat/rds, Loom | `matrix.mtx.gz`, `barcodes.tsv.gz`, `adata.h5ad` | 10x Genomics, Human Cell Atlas |
-| 空间转录组学 | Visium spatial, Xenium Parquet, SpatialData Zarr | `tissue_positions_list.csv`, `scalefactors_json.json` | 10x Visium, Xenium, CosMx |
-| 蛋白组学 | MaxQuant proteinGroups | `PXD022214_proteinGroups.txt` (1,486蛋白) | PRIDE (Crohn's) |
-| 代谢组学 | MetaboLights MAF | `MTBLS670_POS_maf.tsv` (867特征) | MetaboLights (Human Plasma) |
-| 多组学 | mRNA/miRNA/Protein + Clinical | `mrna.csv`, `mirna_raw.csv`, `protein.csv` | TCGA BRCA (Recherche Data Gouv) |
-| 微生物组学 | QIIME OTU表, FASTA, GFF3, TSV元数据 | `hmp_otu_table_v13.txt.gz`, `mgnify_MGYG000000001.fna` | NIH HMP, EBI MGnify |
-| 临床统计 | CDISC ADaM, Survival, FAERS | `cdisc_adsl_subject_level.csv`, `gbsg2_breast_cancer_survival.csv` | PHUSE/CDISC, FDA |
-| 生物统计 | NHANES, Framingham, Epidemiological | `nhanes_survey_data.csv`, `framingham_heart_study.csv` | CDC, NHANES, 42 数据集 |
+| 基因组学 | VCF, BED, FASTA, PLINK, narrowPeak | `1000genomes_chr22/chr22_274samples.*`, `ncbi_refseq_sequences/human_genes_cdna.fa` | 1000 Genomes, Ensembl, NCBI, ENCODE |
+| 表观遗传学 | narrowPeak, Methylation Matrix, CpG Islands | `geo_methylation/GSE50498_series_matrix.txt.gz`, `ucsc_cpg_islands/cpgIslandExt_hg38.bed` | ENCODE, GEO, UCSC, ChIP-Atlas |
+| 转录组学 (bulk) | Count Matrix, GEO Series, GTEx | `gse152075_*/GSE152075_raw_counts.tsv.gz`, `gtex_v10_*/` | GEO (COVID-19), GTEx v10 |
+| ↳ 单细胞转录组学 | Cell Ranger MEX, h5ad, Seurat/rds, Loom | `matrix.mtx.gz`, `barcodes.tsv.gz`, `adata.h5ad` | 10x Genomics, Human Cell Atlas |
+| ↳ 空间转录组学 | Visium spatial, Xenium Parquet, SpatialData Zarr | `tissue_positions_list.csv`, `scalefactors_json.json` | 10x Visium, Xenium, CosMx |
+| 蛋白组学 | MaxQuant proteinGroups, CPTAC CSV | `pride_pxd022214/PXD022214_proteinGroups.txt` (1,486蛋白) | PRIDE, CPTAC, Protein Atlas |
+| 代谢组学 | MetaboLights MAF, mzTab, NMR bins | `proj08_MTBLS670_*/MTBLS670_POS_maf.tsv` (867特征) | MetaboLights, MetaboAnalyst |
+| 多组学 | mRNA/miRNA/Protein + Clinical | `tcga_brca_standalone/mrna.csv`, `mirna_raw.csv`, `protein.csv` | TCGA BRCA, CancerMOBI, mixOmics |
+| 微生物组学 | QIIME OTU表, FASTA, GFF3, TSV元数据 | `hmp/hmp_otu_table_v13.txt.gz`, `mgnify_human_gut/mgnify_MGYG000000001.fna` | NIH HMP, EBI MGnify |
+| 临床统计 | CDISC ADaM, Survival, FAERS | `cdisc_adam_pilot/cdisc_adsl_subject_level.csv`, `geo_oncology_survival/gbsg2_breast_cancer_survival.csv` | PHUSE/CDISC, FDA, MIMIC-III |
+| 生物统计 | NHANES, Framingham, Epidemiological | `cdc_nchs/nhanes_survey_data.csv`, `framingham/framingham_heart_study.csv` | CDC, NHANES, IHME GBD, WHO |
 
 ## 快速开始
 
@@ -66,105 +68,100 @@ scripts/                        # 数据下载与分析脚本
 
 ### R 用户
 ```r
-# 基因组学
-library(vcfR)
-vcf <- read.vcfR("data/01_genomics/basic.vcf")
+# 基因组学 — PLINK binary
+# plink --bfile data/01_genomics/1000genomes_chr22/chr22_274samples --freq
 
-# 人类参考 cDNA
+# 基因组学 — NCBI RefSeq cDNA
 library(Biostrings)
-cdna <- readDNAStringSet("data/01_genomics/human_genes_cdna.fa")
+cdna <- readDNAStringSet("data/01_genomics/ncbi_refseq_sequences/human_genes_cdna.fa")
 
-# PLINK (命令行)
-# plink --bfile data/01_genomics/chr22_20samples --freq
-
-# 表观遗传学 (GEO 甲基化矩阵)
+# 表观遗传学 — GEO 甲基化矩阵 (需先下载 .gz)
 library(GEOquery)
-gse <- getGEO(filename="data/02_epigenetics/GSE50498_series_matrix.txt.gz")
+gse <- getGEO(filename="data/02_epigenetics/geo_methylation/GSE50498_series_matrix.txt.gz")
 
-# 转录组学
-counts <- read.csv("data/03_transcriptomics/GSE152075_raw_counts.txt.gz", sep="\t")
-metadata <- read.csv("data/03_transcriptomics/sample_metadata.csv")
+# 转录组学 — COVID-19 RNA-seq (需先下载 .gz)
+counts <- read.csv("data/03_transcriptomics/gse152075_sarscov2_human_rnaseq/GSE152075_raw_counts.tsv.gz", sep="\t")
+metadata <- read.csv("data/03_transcriptomics/gse152075_sarscov2_human_rnaseq/GSE152075_metadata.tsv", sep="\t")
 
-# 蛋白组学 (MaxQuant)
-proteinGroups <- read.table("data/04_proteomics/PXD022214_proteinGroups.txt", 
+# 蛋白组学 — PRIDE MaxQuant
+proteinGroups <- read.table("data/04_proteomics/pride_pxd022214/PXD022214_proteinGroups.txt", 
                             sep="\t", header=TRUE, quote="")
 
-# 代谢组学 (MetaboLights MAF)
-metab <- read.table("data/05_metabolomics/MTBLS670_POS_maf.tsv", 
+# 代谢组学 — MetaboLights MAF
+metab <- read.table("data/05_metabolomics/proj08_MTBLS670_human_plasma_proteaseK_lcms/MTBLS670_POS_maf.tsv", 
                     sep="\t", header=TRUE)
 
-# 多组学整合 (TCGA BRCA)
-mrna <- read.csv("data/06_multiomics/mrna.csv", row.names=1)
-protein <- read.csv("data/06_multiomics/protein.csv", row.names=1, sep=" ")
-clinical <- read.csv("data/06_multiomics/clinical.csv")
+# 多组学整合 — TCGA BRCA
+mrna <- read.csv("data/06_multiomics/tcga_brca_standalone/mrna.csv", row.names=1)
+protein <- read.csv("data/06_multiomics/tcga_brca_standalone/protein.csv", row.names=1, sep=" ")
+clinical <- read.csv("data/06_multiomics/tcga_brca_standalone/clinical.csv")
 
-# 微生物组学
-library(phyloseq)
-otu <- read.table("data/09_microbiome/hmp_otu_table_v13.txt.gz", 
+# 微生物组学 — HMP 16S OTU (需先下载 .gz)
+otu <- read.table("data/09_microbiome/hmp/hmp_otu_table_v13.txt.gz", 
                   sep="\t", header=TRUE, comment.char="", skip=1)
-metadata <- read.table("data/09_microbiome/hmp_v13_sample_map.txt",
-                       sep="\t", header=TRUE)
+sample_map <- read.table("data/09_microbiome/hmp/hmp_v13_sample_map.txt",
+                         sep="\t", header=TRUE)
 
-# MGnify 基因组
+# 微生物组学 — MGnify 基因组
 library(Biostrings)
-genome <- readDNAStringSet("data/09_microbiome/mgnify_MGYG000000001.fna")
-proteins <- readAAStringSet("data/09_microbiome/mgnify_MGYG000000001.faa")
+genome <- readDNAStringSet("data/09_microbiome/mgnify_human_gut/mgnify_MGYG000000001.fna")
+proteins <- readAAStringSet("data/09_microbiome/mgnify_human_gut/mgnify_MGYG000000001.faa")
 
-# 临床统计 - CDISC ADaM
-library(haven)
-adae <- read_xpt("data/07_clinical_stats/adae.xpt")
-adsl <- read_xpt("data/07_clinical_stats/adsl.xpt")
+# 临床统计 — CDISC ADaM
+adae <- read.csv("data/07_clinical_stats/cdisc_adam_pilot/cdisc_adae_adverse_events.csv")
+adsl <- read.csv("data/07_clinical_stats/cdisc_adam_pilot/cdisc_adsl_subject_level.csv")
 
-# 生存分析
+# 临床统计 — 生存分析
 library(survival)
-gbcg <- read.csv("data/07_clinical_stats/gbsg2_breast_cancer_survival.csv")
+gbcg <- read.csv("data/07_clinical_stats/geo_oncology_survival/gbsg2_breast_cancer_survival.csv")
 fit <- survfit(Surv(survival_time_days, censored) ~ treatment, data=gbcg)
 
-# 生物统计学 - NHANES
-nhanes <- read.csv("data/08_biostatistics/nhanes_survey_data.csv")
-framingham <- read.csv("data/08_biostatistics/framingham_heart_study.csv")
+# 生物统计学 — NHANES & Framingham
+nhanes <- read.csv("data/08_biostatistics/cdc_nchs/nhanes_survey_data.csv")
+framingham <- read.csv("data/08_biostatistics/framingham/framingham_heart_study.csv")
 ```
 
 ### Python 用户
 ```python
 import pandas as pd
 
-# 转录组学
-counts = pd.read_csv("data/03_transcriptomics/GSE152075_raw_counts.txt.gz", sep="\t")
+# 转录组学 — COVID-19 RNA-seq (需先下载 .gz)
+counts = pd.read_csv("data/03_transcriptomics/gse152075_sarscov2_human_rnaseq/GSE152075_raw_counts.tsv.gz", sep="\t")
+metadata = pd.read_csv("data/03_transcriptomics/gse152075_sarscov2_human_rnaseq/GSE152075_metadata.tsv", sep="\t")
 
-# 蛋白组学
-protein = pd.read_table("data/04_proteomics/PXD022214_proteinGroups.txt")
+# 蛋白组学 — PRIDE MaxQuant
+protein = pd.read_table("data/04_proteomics/pride_pxd022214/PXD022214_proteinGroups.txt")
 
-# 代谢组学
-metab = pd.read_table("data/05_metabolomics/MTBLS670_POS_maf.tsv")
+# 代谢组学 — MetaboLights MAF
+metab = pd.read_table("data/05_metabolomics/proj08_MTBLS670_human_plasma_proteaseK_lcms/MTBLS670_POS_maf.tsv")
 
-# 多组学整合
-mrna = pd.read_csv("data/06_multiomics/mrna.csv", index_col=0)
-mirna = pd.read_csv("data/06_multiomics/mirna_raw.csv", index_col=0)
-protein = pd.read_csv("data/06_multiomics/protein.csv", index_col=0, sep=" ")
-clinical = pd.read_csv("data/06_multiomics/clinical.csv")
+# 多组学整合 — TCGA BRCA
+mrna = pd.read_csv("data/06_multiomics/tcga_brca_standalone/mrna.csv", index_col=0)
+mirna = pd.read_csv("data/06_multiomics/tcga_brca_standalone/mirna_raw.csv", index_col=0)
+protein = pd.read_csv("data/06_multiomics/tcga_brca_standalone/protein.csv", index_col=0, sep=" ")
+clinical = pd.read_csv("data/06_multiomics/tcga_brca_standalone/clinical.csv")
 
-# 微生物组学
-otu = pd.read_table("data/09_microbiome/hmp_otu_table_v13.txt.gz", 
+# 微生物组学 — HMP 16S OTU (需先下载 .gz)
+otu = pd.read_table("data/09_microbiome/hmp/hmp_otu_table_v13.txt.gz", 
                     skiprows=1, compression="gzip")
-sample_map = pd.read_table("data/09_microbiome/hmp_v13_sample_map.txt")
+sample_map = pd.read_table("data/09_microbiome/hmp/hmp_v13_sample_map.txt")
 
-# GFF3 注释
+# 微生物组学 — MGnify GFF3 注释
 import gffutils
-db = gffutils.create_db("data/09_microbiome/mgnify_MGYG000000001.gff",
+db = gffutils.create_db("data/09_microbiome/mgnify_human_gut/mgnify_MGYG000000001.gff",
                          dbfn=":memory:")
 
-# 临床统计
-survival = pd.read_csv("data/07_clinical_stats/gbsg2_breast_cancer_survival.csv")
-adae = pd.read_csv("data/07_clinical_stats/cdisc_adae_adverse_events.csv")
+# 临床统计 — 生存分析 & CDISC ADaM
+survival = pd.read_csv("data/07_clinical_stats/geo_oncology_survival/gbsg2_breast_cancer_survival.csv")
+adae = pd.read_csv("data/07_clinical_stats/cdisc_adam_pilot/cdisc_adae_adverse_events.csv")
 
-# 生物统计学
-nhanes = pd.read_csv("data/08_biostatistics/nhanes_survey_data.csv")
-framingham = pd.read_csv("data/08_biostatistics/framingham_heart_study.csv")
+# 生物统计学 — NHANES & Framingham
+nhanes = pd.read_csv("data/08_biostatistics/cdc_nchs/nhanes_survey_data.csv")
+framingham = pd.read_csv("data/08_biostatistics/framingham/framingham_heart_study.csv")
 
-# 单细胞 (scanpy)
-import scanpy as sc
-adata = sc.read_h5ad("data/your_data.h5ad")
+# 单细胞转录组学 (需先下载 .h5ad: 见 docs/formats/10_single_cell_spatial_formats.md)
+# import scanpy as sc
+# adata = sc.read_h5ad("data/your_file.h5ad")
 ```
 
 ## 数据来源
@@ -184,6 +181,7 @@ adata = sc.read_h5ad("data/your_data.h5ad")
 - **MetaboAnalyst** (metaboanalyst.ca) — 代谢组学示例数据集
 - **Metabolomics Workbench** (metabolomicsworkbench.org) — 代谢组学 NMR/LC-MS
 - **Recherche Data Gouv** (DOI:10.15454/YNMQUY) — TCGA BRCA 多组学数据
+- **mixOmics** (github.com/mixOmicsTeam/mixOmics) — 多组学整合示例 (breast.TCGA)
 - **CancerMOBI** (github.com/SinaTabakhi/CancerMOBI) — 多组学生物标志物基准
 - **MLomics Pan-cancer** — 多组学泛癌分类
 - **NIH HMP** (hmpdacc.org) — 人类微生物组计划 16S rRNA
