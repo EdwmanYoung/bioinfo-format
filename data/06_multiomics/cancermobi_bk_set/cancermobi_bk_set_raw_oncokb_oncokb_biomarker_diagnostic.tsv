@@ -1,0 +1,204 @@
+Level	Gene	Alterations	Cancer Types
+Dx1	ABL1	BCR-ABL1 Fusion	AML with BCR-ABL1
+Dx1	ABL1	BCR-ABL1 Fusion	B-Lymphoblastic Leukemia/Lymphoma with t(9;22)(q34.1;q11.2);BCR-ABL1
+Dx1	ABL1	BCR-ABL1 Fusion	Chronic Myeloid Leukemia, BCR-ABL1+
+Dx1	ABL1	BCR-ABL1 Fusion	Mixed Phenotype Acute Leukemia with t(9;22)(q34.1;q11.2); BCR-ABL1
+Dx1	ABL1	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	ABL2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	ALK	Fusions	ALK Positive Large B-Cell Lymphoma
+Dx1	ALK	Fusions	Anaplastic Large-Cell Lymphoma ALK Positive
+Dx1	CBFB	CBFB-MYH11 Fusion	AML with inv(16)(p13.1q22) or t(16;16)(p13.1;q22);CBFB-MYH11
+Dx1	CEBPA	R300G, bZIP Region In-Frame Deletions, bZIP Region In-Frame Insertions	AML with Biallelic Mutations of CEBPA
+Dx1	CRLF2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	DEK	DEK-NUP214 Fusion	AML with t(6;9)(p23;q34.1);DEK-NUP214
+Dx1	EPOR	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	FGFR1	Fusions	Myeloid/Lymphoid Neoplasms with FGFR1 Rearrangement
+Dx1	IL3	IGH-IL3 Fusion	B-Lymphoblastic Leukemia/Lymphoma with t(5;14)(q31.1;q32.3) IL3-IGH
+Dx1	IRF4	Fusions	Large B-Cell Lymphoma with IRF4 Rearrangement
+Dx1	JAK2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	JAK2	PCM1-JAK2 Fusion	Myeloid/Lymphoid Neoplasms with PCM1-JAK2
+Dx1	KMT2A	Fusions	B-Lymphoblastic Leukemia/Lymphoma with t(v;11q23.3);KMT2A Rearranged
+Dx1	KMT2A	Fusions	Mixed Phenotype Acute Leukemia with t(v;11q23.3); KMT2A Rearranged
+Dx1	KMT2A	KMT2A-MLLT3 Fusion	AML with t(9;11)(p21.3;q23.3);MLLT3-KMT2A
+Dx1	MYC	Fusions	High-Grade B-Cell Lymphoma, with MYC and BCL2 and/or BCL6 Rearrangements
+Dx1	NPM1	Oncogenic Mutations	AML with Mutated NPM1
+Dx1	PDGFRA	Fusions	Myeloid/Lymphoid Neoplasms with PDGFRA Rearrangement
+Dx1	PDGFRB	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx1	PDGFRB	Fusions	Myeloid/Lymphoid Neoplasms with PDGFRB Rearrangement
+Dx1	RARA	Fusions	APL with PML-RARA
+Dx1	RBM15	RBM15-MRTFA Fusion	AML (megakaryoblastic) with t(1;22)(p13.3;q13.3);RBM15-MKL1
+Dx1	RUNX1	ETV6-RUNX1 Fusion	B-Lymphoblastic Leukemia/Lymphoma with t(12;21)(p13.2;q22.1); ETV6-RUNX1
+Dx1	RUNX1	Oncogenic Mutations	AML with Mutated RUNX1
+Dx1	RUNX1	RUNX1-RUNX1T1 Fusion	AML with t(8;21)(q22;q22.1);RUNX1-RUNX1T1
+Dx1	TCF3	TCF3-PBX1 Fusion	B-Lymphoblastic Leukemia/Lymphoma with t(1;19)(q23;p13.3);TCF3-PBX1
+Dx1	TYK2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx2	ASXL1	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	ASXL1	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	BCL2	Fusions	High-Grade B-Cell Lymphoma, with MYC and BCL2 and/or BCL6 Rearrangements
+Dx2	BCL2	IGH-BCL2 Fusion	Follicular Lymphoma
+Dx2	BCL6	Fusions	High-Grade B-Cell Lymphoma, with MYC and BCL2 and/or BCL6 Rearrangements
+Dx2	BCOR	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	BCOR	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	BRAF	V600E	Hairy Cell Leukemia
+Dx2	BRAF	V600E	Langerhans Cell Histiocytosis
+Dx2	CALR	Oncogenic Mutations	Essential Thrombocythemia
+Dx2	CALR	Oncogenic Mutations	MDS/MPN with Ring Sideroblasts and Thrombocytosis
+Dx2	CALR	Oncogenic Mutations	Myeloproliferative Neoplasms
+Dx2	CALR	Oncogenic Mutations	Primary Myelofibrosis
+Dx2	CBL	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	CBL	Oncogenic Mutations	Juvenile Myelomonocytic Leukemia
+Dx2	CBL	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	CCND1	IGH-CCND1 Fusion	Mantle Cell Lymphoma
+Dx2	CDKN2A	Deletion	AML with BCR-ABL1
+Dx2	CDKN2A	Deletion	B-Lymphoblastic Leukemia/Lymphoma
+Dx2	CDKN2A	Deletion	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	CREBBP	KAT6A-CREBBP Fusion	Acute Myeloid Leukemia
+Dx2	CSF3R	Oncogenic Mutations	Chronic Neutrophilic Leukemia
+Dx2	DNMT3A	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	ETNK1	Oncogenic Mutations	Atypical Chronic Myeloid Leukemia, BCR-ABL1-
+Dx2	ETV6	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	EZH2	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	EZH2	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	FBXW7	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	FGFR3	IGH-FGFR3 Fusion	Plasma Cell Myeloma
+Dx2	FLT3	D835, D839G, I836, I867S, N676K, N841I, R834Q, Y842C	Acute Myeloid Leukemia
+Dx2	FLT3	Internal tandem duplication	Acute Myeloid Leukemia
+Dx2	GATA1	MYB-GATA1 Fusion	Acute Myeloid Leukemia
+Dx2	GATA1	Oncogenic Mutations	Myeloid Proliferations Related to Down Syndrome
+Dx2	IDH1	Oncogenic Mutations	Acute Myeloid Leukemia
+Dx2	IDH1	R132	Myelodysplastic Syndromes
+Dx2	IDH2	Oncogenic Mutations	Acute Myeloid Leukemia
+Dx2	IKZF1	Deletion	AML with BCR-ABL1
+Dx2	IKZF1	Deletion	B-Lymphoblastic Leukemia/Lymphoma
+Dx2	IKZF1	Deletion	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Dx2	JAK2	Exon 12 in-frame deletions, Exon 12 in-frame insertions, Exon 12 missense mutations	Polycythemia Vera
+Dx2	JAK2	Oncogenic Mutations	Essential Thrombocythemia
+Dx2	JAK2	Oncogenic Mutations	Myeloproliferative Neoplasms
+Dx2	JAK2	Oncogenic Mutations	Primary Myelofibrosis
+Dx2	JAK2	V617F	MDS/MPN with Ring Sideroblasts and Thrombocytosis
+Dx2	JAK2	V617F	Polycythemia Vera
+Dx2	KIT	D816V	Systemic Mastocytosis
+Dx2	KIT	Oncogenic Mutations	AML with t(8;21)(q22;q22.1);RUNX1-RUNX1T1
+Dx2	KMT2A	Fusions	Acute Myeloid Leukemia
+Dx2	KMT2A	Fusions	Myeloid Sarcoma
+Dx2	KMT2A	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	KRAS	Oncogenic Mutations	Juvenile Myelomonocytic Leukemia
+Dx2	KRAS	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	LMO2	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	MPL	Oncogenic Mutations	Essential Thrombocythemia
+Dx2	MPL	Oncogenic Mutations	Myeloproliferative Neoplasms
+Dx2	MPL	Oncogenic Mutations	Primary Myelofibrosis
+Dx2	MPL	W515	MDS/MPN with Ring Sideroblasts and Thrombocytosis
+Dx2	MYC	Fusions	Burkitt Lymphoma
+Dx2	MYD88	L265P	Lymphoplasmacytic Lymphoma
+Dx2	NF1	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	NF1	Oncogenic Mutations	Juvenile Myelomonocytic Leukemia
+Dx2	NOTCH1	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	NPM1	Oncogenic Mutations	Myeloid Sarcoma
+Dx2	NRAS	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	NRAS	Oncogenic Mutations	Juvenile Myelomonocytic Leukemia
+Dx2	NRAS	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	NSD2	IGH-NSD2 Fusion	Plasma Cell Myeloma
+Dx2	PHF6	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	PHF6	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	PPM1D	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	PTPN11	Oncogenic Mutations	Juvenile Myelomonocytic Leukemia
+Dx2	RUNX1	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	RUNX1	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	SETBP1	D868, E858, G870, I865, S869, T864	Chronic Myelomonocytic Leukemia
+Dx2	SETBP1	D868, E858, G870, I865, S869, T864	Myelodysplastic Syndromes
+Dx2	SETBP1	Oncogenic Mutations	Atypical Chronic Myeloid Leukemia, BCR-ABL1-
+Dx2	SF3B1	Oncogenic Mutations	MDS with Ring Sideroblasts
+Dx2	SF3B1	Oncogenic Mutations	MDS/MPN with Ring Sideroblasts and Thrombocytosis
+Dx2	SF3B1	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	SRSF2	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	SRSF2	P95	MDS with Ring Sideroblasts
+Dx2	SRSF2	P95	Myelodysplastic Syndromes
+Dx2	STAG2	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	TAL1	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TCL1A	TRA-TCL1A Fusion	T-Cell Prolymphocytic Leukemia
+Dx2	TCL1B	TRA-TCL1B Fusion	T-Cell Prolymphocytic Leukemia
+Dx2	TET2	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Dx2	TET2	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	TLX1	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TLX3	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TRA	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TRB	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TRD	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	TRG	Fusions	T-Lymphoblastic Leukemia/Lymphoma
+Dx2	U2AF1	Oncogenic Mutations	MDS with Ring Sideroblasts
+Dx2	U2AF1	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx2	ZRSR2	Oncogenic Mutations	MDS with Ring Sideroblasts
+Dx2	ZRSR2	Oncogenic Mutations	Myelodysplastic Syndromes
+Dx3	ASXL1	Oncogenic Mutations	AML with Myelodysplasia-Related Changes
+Dx3	BCL10	IGH-BCL10 Fusion	Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)
+Dx3	BCL2	IGH-BCL2 Fusion	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	BCL6	Fusions	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	BIRC3	Oncogenic Mutations	Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma
+Dx3	BRAF	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	BRAF	V600E	Erdheim-Chester Disease
+Dx3	CARD11	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	CD274	Amplification	Classical Hodgkin Lymphoma
+Dx3	CD274	Amplification	Primary Mediastinal (Thymic) Large B-Cell Lymphoma
+Dx3	CD79B	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	CIITA	Fusions	Classical Hodgkin Lymphoma
+Dx3	CIITA	Fusions	Primary Mediastinal (Thymic) Large B-Cell Lymphoma
+Dx3	CREBBP	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	CREBBP	Oncogenic Mutations	Follicular Lymphoma
+Dx3	DNMT3A	Oncogenic Mutations	Angioimmunoblastic T-Cell Lymphoma
+Dx3	DNMT3A	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	ECT2L	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	EED	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	EP300	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	EP300	Oncogenic Mutations	Follicular Lymphoma
+Dx3	ETV6	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	EZH2	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	EZH2	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	EZH2	Oncogenic Mutations	Follicular Lymphoma
+Dx3	FLT3	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	FOXP1	IGH-FOXP1 Fusion	Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)
+Dx3	GATA2	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	GATA3	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	ID3	Oncogenic Mutations	Burkitt Lymphoma
+Dx3	IDH1	Oncogenic Mutations	Therapy-Related Myeloid Neoplasms
+Dx3	IDH2	Oncogenic Mutations	Angioimmunoblastic T-Cell Lymphoma
+Dx3	IL7R	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	IRF4	DUSP22-IRF4 Fusion	Anaplastic Large-Cell Lymphoma ALK Negative
+Dx3	IRF4	Fusions	Primary Cutaneous DLBCL, Leg Type
+Dx3	JAK1	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	JAK3	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	KLF2	Oncogenic Mutations	Splenic Marginal Zone Lymphoma
+Dx3	KMT2D	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	KMT2D	Oncogenic Mutations	Follicular Lymphoma
+Dx3	KRAS	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	MALT1	BIRC3-MALT1 Fusion	Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)
+Dx3	MALT1	IGH-MALT1 Fusion	Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)
+Dx3	MAP2K1	Oncogenic Mutations	Langerhans Cell Histiocytosis
+Dx3	MEF2B	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	MEF2B	Oncogenic Mutations	Follicular Lymphoma
+Dx3	MLLT10	PICALM-MLLT10 Fusion	T-Lymphoblastic Leukemia/Lymphoma
+Dx3	MYC	Fusions	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	MYD88	L265P	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	MYD88	L265P	Primary Cutaneous DLBCL, Leg Type
+Dx3	MYD88	L265P	Primary DLBCL of the central nervous system
+Dx3	NOTCH1	Oncogenic Mutations	Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma
+Dx3	NOTCH2	Oncogenic Mutations	Splenic Marginal Zone Lymphoma
+Dx3	NRAS	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	PDCD1LG2	Amplification	Classical Hodgkin Lymphoma
+Dx3	PDCD1LG2	Amplification	Primary Mediastinal (Thymic) Large B-Cell Lymphoma
+Dx3	PHF6	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	PTEN	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Dx3	RELN	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	RHOA	Oncogenic Mutations	Angioimmunoblastic T-Cell Lymphoma
+Dx3	RUNX1	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	SF3B1	Oncogenic Mutations	Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma
+Dx3	SH2B3	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	SOCS1	Oncogenic Mutations	Diffuse Large B-Cell Lymphoma, NOS
+Dx3	STAT3	Oncogenic Mutations	T-Cell Large Granular Lymphocytic Leukemia
+Dx3	STAT5B	Oncogenic Mutations	T-Cell Large Granular Lymphocytic Leukemia
+Dx3	SUZ12	Oncogenic Mutations	Early T-Cell Precursor Lymphoblastic Leukemia
+Dx3	TCF3	Oncogenic Mutations	Burkitt Lymphoma
+Dx3	TET2	Oncogenic Mutations	Angioimmunoblastic T-Cell Lymphoma
+Dx3	TNFAIP3	Oncogenic Mutations	Follicular Lymphoma
+Dx3	TNFRSF14	Oncogenic Mutations	Follicular Lymphoma
+Dx3	TP63	Fusions	Anaplastic Large-Cell Lymphoma ALK Negative

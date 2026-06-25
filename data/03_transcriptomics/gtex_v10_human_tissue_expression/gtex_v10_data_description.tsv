@@ -1,0 +1,11 @@
+Name	Description	Order	Display_Name	Path
+GTEx_Analysis_v10_RNASeQCv2.4.2_gene_reads.gct.gz	Gene Expression Read Counts from RNASeQCv2.4.2.	1		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RNASeQCv2.4.2_gene_tpm.gct.gz	Gene Expression Transcripts Per Million (TPM) from RNASeQCv2.4.2.	2		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz	Median gene-level TPM by tissue. Median expression was calculated from the file GTEx_Analysis_v10_RNASeQCv2.4.2_gene_tpm.gct.gz	4		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_STARv2.7.10a_junctions.gct.gz	Exon-exon junction read counts from STARv2.7.10a.	5		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RSEMv1.3.3_transcripts_expected_count.txt.gz	Expressed Transcript read counts from RSEMv.1.3.3.	6		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RSEMv1.3.3_transcripts_tpm.txt.gz	Transcript TPMs.	7		adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RNASeQCv2.4.2_exon_reads.parquet	"Exon read counts.	"	8		adult-gtex/bulk-gex/v10/rna-seq
+counts-by-tissue		9	Gene read counts by tissue	adult-gtex/bulk-gex/v10/rna-seq
+tpms-by-tissue		10	Gene TPMs by tissue	adult-gtex/bulk-gex/v10/rna-seq
+GTEx_Analysis_v10_RNASeQCv2.4.2_gene_tpm_lcm.gct.gz	Gene Expression Transcripts Per Million (TPM) from RNASeQCv2.4.2. This file contains all the Laser Capture Microdissection (LCM) samples.	3		adult-gtex/bulk-gex/v10/rna-seq

@@ -1,0 +1,364 @@
+﻿Recorded Name from TCGA,DrugBank ID,Standard drug name
+IL2,DB00041,Aldesleukin
+IL-2,DB00041,Aldesleukin
+Interleukin - 2,DB00041,Aldesleukin
+Interleukin-2,DB00041,Aldesleukin
+Alvesin,NA,NA
+Anastrozole,DB01217,Anastrozole
+ANASTROZOLE,DB01217,Anastrozole
+Arimidex,DB01217,Anastrozole
+ARIMIDEX,DB01217,Anastrozole
+PF-04605412,NA,anti-A5B1 integrin monoclonal antibody PF-04605412
+MORAb-004,NA,anti-endosialin/TEM1 monoclonal antibody MORAb-004?
+autologous vaccine,NA,autologous vaccine
+Axitinib,DB06626,Axitinib
+Axitnib,DB06626,Axitinib
+Cediranib,DB04849,AZD2171
+Bacillus Calmette-Guerin (BCG),NA,BCG
+BCG,NA,BCG
+avastin,DB00112,Bevacizumab
+Avastin,DB00112,Bevacizumab
+bevacizumab,DB00112,Bevacizumab
+Bevacizumab,DB00112,Bevacizumab
+BEVACIZUMAB,DB00112,Bevacizumab
+Bicalutamide,DB01128,Bicalutamide
+casodex,DB01128,Bicalutamide
+Casodex,DB01128,Bicalutamide
+bleomycin,DB00290,Bleomycin
+Bleomycin,DB00290,Bleomycin
+BRAF inhibitor,NA,BRAF inhibitor
+cabazitaxel,DB06772,Cabazitaxel
+jevtana,DB06772,Cabazitaxel
+Cabozantinib,DB08875,Cabozantinib
+Cancer Vax,NA,Cancer Vax
+capecitabine,DB01101,Capecitabine
+Capecitabine,DB01101,Capecitabine
+Capecytabinum,DB01101,Capecitabine
+xeloda,DB01101,Capecitabine
+Xeloda,DB01101,Capecitabine
+XELODA,DB01101,Capecitabine
+Xeloda(capecitabine),DB01101,Capecitabine
+Xelox,DB01101,Capecitabine
+carboplatin,DB00958,Carboplatin
+Carboplatin,DB00958,Carboplatin
+CARBOPLATIN,DB00958,Carboplatin
+Carboplatin 5 AUC,DB00958,Carboplatin
+Carboplatine,DB00958,Carboplatin
+Carboplatinum,DB00958,Carboplatin
+Paraplatin,DB00958,Carboplatin
+BCNU,DB00262,Carmustine
+Carmustin,DB00262,Carmustine
+Carmustine,DB00262,Carmustine
+Cetuximab,DB00002,Cetuximab
+erbitux,DB00002,Cetuximab
+Erbitux,DB00002,Cetuximab
+"Chemo, Multi-Agent, NOS",NA,"Chemo, Multi-Agent, NOS"
+"Chemo, NOS",NA,"Chemo, NOS"
+Cilengtide,NA,Cilengtide
+CDDP,DB00515,Cisplatin
+cisplatin,DB00515,Cisplatin
+Cisplatin,DB00515,Cisplatin
+CISPLATIN,DB00515,Cisplatin
+Cisplatinum,DB00515,Cisplatin
+CISPLATINUM,DB00515,Cisplatin
+Copolang,NA,Copolang
+COPOLANG CAPS,NA,COPOLANG CAPS
+cyclophosphamidum,DB00531,Cyclophosphamide
+cyclophosphamide,DB00531,Cyclophosphamide
+Cyclophosphamide,DB00531,Cyclophosphamide
+Cyclophosphane,DB00531,Cyclophosphamide
+CYTOXAN,DB00531,Cyclophosphamide
+Cytoxan,DB00531,Cyclophosphamide
+"cyclophosphamide, vincristine, and dacarbazine",NA,"cyclophosphamide, vincristine, and dacarbazine"
+Ciclosporin,DB00091,Cyclosporine
+Dabrafenib,DB08912,Dabrafenib
+GSK Braf Inhibitor,NA,Dabrafenib
+Dacabarzine,DB00851,Dacarbazine
+dacarbazine,DB00851,Dacarbazine
+Dacarbazine,DB00851,Dacarbazine
+Dacarbazine (DTIC),DB00851,Dacarbazine
+DTIC,DB00851,Dacarbazine
+actinomycin d,DB00970,Dactinomycin
+Actinomycin-D,DB00970,Dactinomycin
+dasatinib,DB01254,Dasatinib
+Dasatinib,DB01254,Dasatinib
+degarelix,DB06699,Degarelix
+Denosumab,DB06643,Denosumab
+Dexamethasone,DB01234,Dexamethasone
+Didox,NA,Didox
+docetaxel,DB01248,Docetaxel
+Docetaxel,DB01248,Docetaxel
+DOCETAXEL,DB01248,Docetaxel
+Doxetaxol,DB01248,Docetaxel
+taxotere,DB01248,Docetaxel
+Taxotere,DB01248,Docetaxel
+TAXOTERE,DB01248,Docetaxel
+Docetaxel +/- Zactima,NA,Docetaxel +/- Zactima
+2B3-101,DB00997,Doxorubicin
+adriamycin,DB00997,Doxorubicin
+Adriamyicin,DB00997,Doxorubicin
+Adriamycin,DB00997,Doxorubicin
+ADRIAMYCIN,DB00997,Doxorubicin
+Adriamycin (doxorubicin),DB00997,Doxorubicin
+Doxil,DB00997,Doxorubicin
+DOXORUBICIN,DB00997,Doxorubicin
+Doxirubicin,DB00997,Doxorubicin
+Doxobubicin,DB00997,Doxorubicin
+doxorubicin,DB00997,Doxorubicin
+Doxorubicinum,DB00997,Doxorubicin
+Doxorubicin,DB00997,Doxorubicin
+Liposomal doxorubicin,DB00997,Doxorubicin
+Adriamycin/Cytoxan,NA,doxorubicin/cyclophosphamide
+Halichondrin,DB04940,E7389
+Halichondrin B,DB04940,E7389
+Enoticumab,NA,Enoticumab
+Epirubicoin,DB00445,Epirubicin
+Epirubicin,DB00445,Epirubicin
+epirubicinum,DB00445,Epirubicin
+Erythropoietin,DB00016,Epoetin alfa
+Halaven,DB08871,Eribulin
+Erlotinib,DB00530,Erlotinib
+Tarceva,DB00530,Erlotinib
+Etoposid,DB00773,Etoposide
+etoposide,DB00773,Etoposide
+Etoposide,DB00773,Etoposide
+Etopside,DB00773,Etoposide
+Vepesid,DB00773,Etoposide
+VP-16,DB00773,Etoposide
+Afinitor,DB01590,Everolimus
+everolimus,DB01590,Everolimus
+EVERolimus,DB01590,Everolimus
+"Everolimus, Gemcitabine, and Cisplatin",NA,"Everolimus, Gemcitabine, and Cisplatin"
+Aromasin,DB00990,Exemestane
+Exemestane,DB00990,Exemestane
+EXEMESTANE,DB00990,Exemestane
+EZN-2968,NA,EZN-2968
+5 FU,DB00544,Fluorouracil
+5-fluorouracil,DB00544,Fluorouracil
+5-Fluorouracil,DB00544,Fluorouracil
+5-Fluorouracil?,DB00544,Fluorouracil
+5-Fluorouracil?,DB00544,Fluorouracil
+5-fluorouracilum,DB00544,Fluorouracil
+5-Fluoruoracil,DB00544,Fluorouracil
+5FU,DB00544,Fluorouracil
+5-FU,DB00544,Fluorouracil
+Doxifluridine,DB00544,Fluorouracil
+fluorouracil,DB00544,Fluorouracil
+Fluorouracil,DB00544,Fluorouracil
+FLUOROURACIL,DB00544,Fluorouracil
+Fluorouracil (5-FU),DB00544,Fluorouracil
+Fluorouracil IV Continuous infusion over 46 hours,NA,Fluorouracil
+Fluoruracil,DB00544,Fluorouracil
+Folfiri,NA,Folfiri
+Folfox,NA,Folfox
+FOLFOX,NA,FOLFOX
+fotemustine,DB04106,Fotemustine
+Fotemustine,DB04106,Fotemustine
+Mustophoran,DB04106,Fotemustine
+faslodex,DB00947,Fulvestrant
+Gefitinib,DB00317,Gefitinib
+gemcitabine,DB00441,Gemcitabine
+Gemcitabine,DB00441,Gemcitabine
+GEMCITABINE,DB00441,Gemcitabine
+Gemcitabine (Gemzar),DB00441,Gemcitabine
+gemcitabine HCL,DB00441,Gemcitabine
+gemzar,DB00441,Gemcitabine
+Gemzar,DB00441,Gemcitabine
+Gemox,NA,Gemox
+Goserelin,DB00014,Goserelin
+Zoladex,DB00014,Goserelin
+GP100,NA,GP100
+GP-100,NA,GP-100
+HSC vaccine injection,NA,HSC vaccine injection
+Hydrocortisone,DB00741,Hydrocortisone
+Hydroxyurea,DB01005,Hydroxyurea
+Ifosfamid,NA,Ifosfamid
+Ifex,DB01181,Ifosfamide
+Ifosfamide,DB01181,Ifosfamide
+Gleevec,DB00619,Imatinib
+imatinib,DB00619,Imatinib
+Imatinib,DB00619,Imatinib
+INF,DB00065,Infliximab
+Alferon,DB00034,"Interferon Alfa-2a, Recombinant"
+Interferon-alfa,DB00034,"Interferon Alfa-2a, Recombinant"
+Interferon alfa,DB00034,"Interferon Alfa-2a, Recombinant"
+Interferon alfa-2b,DB00105,"Interferon Alfa-2b, Recombinant"
+interferon,DB00069,Interferon alfacon-1
+Interferon,DB00069,Interferon alfacon-1
+Interferon-?2,DB00011,Interferon alfa-n1
+interferon alpha,DB00011,Interferon alfa-n1
+Interferon alpha,DB00011,Interferon alfa-n1
+Interferon Alpha,DB00011,Interferon alfa-n1
+Interferon-?2,DB00011,Interferon alfa-n1
+I131-81C6,NA,iodine I 131 monoclonal antibody 81C6
+ipilimumab,DB06186,Ipilimumab
+Ipilimumab,DB06186,Ipilimumab
+camptosar,DB00762,Irinotecan
+Camptosar,DB00762,Irinotecan
+CPT-11,DB00762,Irinotecan
+irinotecan,DB00762,Irinotecan
+Irinotecan,DB00762,Irinotecan
+Irinotecan Hydrochloride,DB00762,Irinotecan
+Ixabepilone,DB04845,Ixabepilone
+ketoconazole,DB01026,Ketoconazole
+Lapatinib,DB01259,Lapatinib
+Femara,DB01006,Letrozole
+LETROZOLE,DB01006,Letrozole
+Letrozole,DB01006,Letrozole
+Folinic acid,DB00650,Leucovorin
+Folinic Acid,DB00650,Leucovorin
+leucovorin,DB00650,Leucovorin
+Leucovorin,DB00650,Leucovorin
+leucovorin calcium,DB00650,Leucovorin
+Leucovorin Calcium,DB00650,Leucovorin
+Eligard,DB00007,Leuprolide
+Leuprorelin,DB00007,Leuprolide
+Leuprolide,DB00007,Leuprolide
+Lupron,DB00007,Leuprolide
+SYNTHROID,DB00451,Levothyroxine
+cytomel,DB00279,Liothyronine
+Cytomel,DB00279,Liothyronine
+CCNU,DB01206,Lomustine
+lomustine,DB01206,Lomustine
+Lomustine,DB01206,Lomustine
+LOMUSTINE,DB01206,Lomustine
+LOMUSTINE (CCNU),DB01206,Lomustine
+LY228820,NA,LY228820
+Megace,DB00351,Megestrol acetate
+MEL-44,NA,MEL-44
+Alkeran,DB01042,Melphalan
+melphalan,DB01042,Melphalan
+Melphalan,DB01042,Melphalan
+methotrexate,DB00563,Methotrexate
+Methotrexate,DB00563,Methotrexate
+Medrol,DB00959,Methylprednisolone
+Micomycin,DB00305,Mitomycin
+Mitomycin,DB00305,Mitomycin
+Mitomycin C,DB00305,Mitomycin
+mitotane,DB00648,Mitotane
+Mitoxantrone,DB01204,Mitoxantrone
+Mesna,DB01024,Mycophenolic acid
+MESNA,DB01024,Mycophenolic acid
+CDR0000654697,NA,NA
+PLFE,NA,NA
+PORTEC3-radiation alone,NA,NA
+rec MAGE3-AS+AS15 ASCI vs Placebo,NA,NA
+recPRAME+AS15 ASCI,NA,NA
+VMCL,NA,NA
+Nilutamide,DB00665,Nilutamide
+Nimustine,DB00665,Nilutamide
+nivolumab,NA,nivolumab
+Zofran,DB00904,Ondansetron
+Eloxatin,DB00526,Oxaliplatin
+Eloxatin(oxaliplatin),DB00526,Oxaliplatin
+oxaliplatin,DB00526,Oxaliplatin
+Oxaliplatin,DB00526,Oxaliplatin
+OXALIPLATIN,DB00526,Oxaliplatin
+abraxane,DB01229,Paclitaxel
+Abraxane,DB01229,Paclitaxel
+Pacitaxol,DB01229,Paclitaxel
+paclitaxel,DB01229,Paclitaxel
+Paclitaxel,DB01229,Paclitaxel
+Paclitaxol,DB01229,Paclitaxel
+taxol,DB01229,Paclitaxel
+Taxol,DB01229,Paclitaxel
+TAXOL,DB01229,Paclitaxel
+Taxol/Paclitaxel,DB01229,Paclitaxel
+Pamidronate,DB00282,Pamidronate
+Panitumumab,NA,Panitumumab
+Patrin,NA,Patrin
+pazopanib,DB06589,Pazopanib
+Pazopanib,DB06589,Pazopanib
+Votrient,DB06589,Pazopanib
+Neulasta,DB00019,Pegfilgrastim
+NEULASTA,DB00019,Pegfilgrastim
+alimta,DB00642,Pemetrexed
+Alimta,DB00642,Pemetrexed
+Almita,DB00642,Pemetrexed
+pemetrexed,DB00642,Pemetrexed
+Pemetrexed,DB00642,Pemetrexed
+PEMETREXED,DB00642,Pemetrexed
+pemetrexed disodium,DB00642,Pemetrexed
+PI88,DB05808,PI-88
+platinum,NA,Platinum
+Platinum,NA,Platinum
+PNU-159548,NA,PNU-159548
+Poly E,NA,Poly E
+Polyplatillen,CHEBI:81550,Polyplatillen
+procarbazine,DB01168,Procarbazine
+Procarbazine,DB01168,Procarbazine
+PROCARBAZINE,DB01168,Procarbazine
+px-866,NA,px-866
+R1507,NA,R1507
+raloxifene,DB00481,Raloxifene
+recMAGE- A3,NA,recMAGE- A3
+Laferon,NA,recombinant interferon-α2b?
+IL-18,NA,recombinant interleukin-18
+MAGE-3,NA,recombinant MAGE-3.1 antigen?
+Mage A3,NA,recombinant MAGE-3.1 antigen?
+regorafenib,DB08896,Regorafenib
+RenAmin,NA,RenAmin
+Resiquimod,NA,Resiquimod
+AP-23573 (ARIAD),NA,ridaforolimus
+rigosertib,NA,rigosertib
+Rituxan,DB00073,Rituximab
+GM-CSF,DB00020,Sargramostim
+Leukine,DB00020,Sargramostim
+Naxavar,DB00398,Sorafenib
+Nexavar,DB00398,Sorafenib
+sorafenib,DB00398,Sorafenib
+Sorafenib,DB00398,Sorafenib
+streptozocin,DB00428,Streptozocin
+Sulindac,DB00605,Sulindac
+sunitinib,DB01268,Sunitinib
+Sunitinib,DB01268,Sunitinib
+sutent,DB01268,Sunitinib
+Sutent,DB01268,Sunitinib
+SUTENT,DB01268,Sunitinib
+Talimogene Laherparepvec (T-VEC),NA,Talimogene Laherparepvec (T-VEC)
+tamoxifen,DB00675,Tamoxifen
+Tamoxifen,DB00675,Tamoxifen
+TAMOXIFEN,DB00675,Tamoxifen
+TS-1,NA,tegafur-gimeracil-oteracil potassium??
+ABT-888 and temozolomide,DB00853,Temozolomide
+Temodal,DB00853,Temozolomide
+temodar,DB00853,Temozolomide
+Temodar,DB00853,Temozolomide
+Temozolamide,DB00853,Temozolomide
+temozolomide,DB00853,Temozolomide
+Temozolomide,DB00853,Temozolomide
+TEMOZOLOMIDE,DB00853,Temozolomide
+Temsirolimus,DB06287,Temsirolimus
+TORISEL,DB06287,Temsirolimus
+Thalidomide,DB01041,Thalidomide
+Themozolomide,DB00853,Themozolomide
+Threshold-302,NA,Threshold-302
+Topotecan,DB01030,Topotecan
+Topotecan HCl,DB01030,Topotecan
+Fareston,DB00539,Toremifene
+ET-743,DB05109,Trabectedin
+trabectedin,DB05109,Trabectedin
+Yondelis,DB05109,Trabectedin
+Trametinib,DB08911,Trametinib
+HERCEPTIN,DB00072,Trastuzumab
+Herceptin,DB00072,Trastuzumab
+Trastuzumab,DB00072,Trastuzumab
+Trelstar,NA,Trelstar
+Triptorelin,NA,triptorelin
+Tyrosine kinase inhibitor,NA,Tyrosine kinase inhibitor
+ABT-888,NA,veliparib
+vemurafenib,DB08881,Vemurafenib
+Vemurafenib,DB08881,Vemurafenib
+VEMURAFENIB,DB08881,Vemurafenib
+vinblastine,DB00570,Vinblastine
+Vinblastine,DB00570,Vinblastine
+vincristine,DB00570,Vincristine
+Vincristine,DB00570,Vincristine
+VINCRISTINE,DB00570,Vincristine
+Navelbine,DB00361,Vinorelbine
+Vinorelbin,DB00361,Vinorelbine
+Vinorelbine,DB00361,Vinorelbine
+Vorinostat,DB02546,Vorinostat
+Yervoy,NA,Yervoy
+Zoledronic acid,DB00399,Zoledronate
+Zometa,DB00399,Zoledronate

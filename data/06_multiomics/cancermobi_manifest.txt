@@ -1,0 +1,35 @@
+CancerMOBI-Bench Downloaded Files Manifest
+============================================================
+Source: https://zenodo.org/api/records/17993142/files/data.zip/content
+Total files: 30
+
+cancermobi_TCGA_drug_response_Cisplatin-BLCA_drug_response_Cisplatin-BLCA_CNV+DNAm+SNV+mRNA+miRNA.pkl | 45.7 MB | TCGA/drug_response_Cisplatin-BLCA/drug_response_Cisplatin-BLCA_CNV+DNAm+SNV+mRNA+miRNA.pkl
+cancermobi_TCGA_drug_response_Temozolomide-LGG_drug_response_Temozolomide-LGG_CNV+DNAm+SNV+mRNA+miRNA.pkl | 85.8 MB | TCGA/drug_response_Temozolomide-LGG/drug_response_Temozolomide-LGG_CNV+DNAm+SNV+mRNA+miRNA.pkl
+cancermobi_TCGA_TCGA_cpg2gene_mapping.csv | 19.4 MB | TCGA/TCGA_cpg2gene_mapping.csv
+cancermobi_TCGA_TCGA_miRNA2gene_mapping.csv | 26.4 MB | TCGA/TCGA_miRNA2gene_mapping.csv
+cancermobi_TCGA_TCGA_protein2gene_mapping.csv | 0.0 MB | TCGA/TCGA_protein2gene_mapping.csv
+cancermobi_TCGA_mRNA_gene_list.csv | 2.3 MB | TCGA/mRNA_gene_list.csv
+cancermobi_TCGA_sample_info.tsv | 1.0 MB | TCGA/sample_info.tsv
+cancermobi_TCGA_TCGA_drug_info_fromDing2016.csv | 0.3 MB | TCGA/TCGA_drug_info_fromDing2016.csv
+cancermobi_TCGA_drug_name_standardization_fromDing2016.csv | 0.0 MB | TCGA/drug_name_standardization_fromDing2016.csv
+cancermobi_bk_set_processed_survival_task_bks.csv | 0.0 MB | bk_set/processed/survival_task_bks.csv
+cancermobi_bk_set_processed_drug_response_task_bks.csv | 0.0 MB | bk_set/processed/drug_response_task_bks.csv
+cancermobi_bk_set_processed_drug_bks.csv | 4.3 MB | bk_set/processed/drug_bks.csv
+cancermobi_bk_set_processed_prog_bks.csv | 0.2 MB | bk_set/processed/prog_bks.csv
+cancermobi_bk_set_raw_cgi_cgi_biomarkers_latest.tsv | 0.3 MB | bk_set/raw/cgi/cgi_biomarkers_latest.tsv
+cancermobi_bk_set_raw_civic_01-June-2025-ClinicalEvidenceSummaries.tsv | 3.5 MB | bk_set/raw/civic/01-June-2025-ClinicalEvidenceSummaries.tsv
+cancermobi_bk_set_raw_oncokb_oncokb_biomarker_diagnostic.tsv | 0.0 MB | bk_set/raw/oncokb/oncokb_biomarker_diagnostic.tsv
+cancermobi_bk_set_raw_oncokb_oncokb_biomarker_prognostic.tsv | 0.0 MB | bk_set/raw/oncokb/oncokb_biomarker_prognostic.tsv
+cancermobi_bk_set_raw_oncokb_oncokb_biomarker_therapeutic.tsv | 0.0 MB | bk_set/raw/oncokb/oncokb_biomarker_therapeutic.tsv
+cancermobi_TCGA_hgnc_complete_set.txt | 15.8 MB | TCGA/hgnc_complete_set.txt
+cancermobi_STRING_PPI_data_topology_filtered0.7.csv | 11.8 MB | STRING_PPI_data/topology_filtered0.7.csv
+cancermobi_synthetic_InterSIM_ref_values_CpG.gene.map.for.DEG_survival_BRCA.csv | 0.2 MB | synthetic/InterSIM/ref_values/CpG.gene.map.for.DEG_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_cor.expr.protein_survival_BRCA.csv | 0.0 MB | synthetic/InterSIM/ref_values/cor.expr.protein_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_cor.methyl.expr_survival_BRCA.csv | 0.1 MB | synthetic/InterSIM/ref_values/cor.methyl.expr_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_mean.M_survival_BRCA.csv | 0.2 MB | synthetic/InterSIM/ref_values/mean.M_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_mean.expr.with.mapped.protein_survival_BRCA.csv | 0.0 MB | synthetic/InterSIM/ref_values/mean.expr.with.mapped.protein_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_mean.expr_survival_BRCA.csv | 0.1 MB | synthetic/InterSIM/ref_values/mean.expr_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_mean.protein_survival_BRCA.csv | 0.0 MB | synthetic/InterSIM/ref_values/mean.protein_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_methyl.gene.level.mean_survival_BRCA.csv | 0.1 MB | synthetic/InterSIM/ref_values/methyl.gene.level.mean_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_protein.gene.map.for.DEP_survival_BRCA.csv | 0.0 MB | synthetic/InterSIM/ref_values/protein.gene.map.for.DEP_survival_BRCA.csv
+cancermobi_synthetic_InterSIM_ref_values_sigma.protein_survival_BRCA.csv | 0.2 MB | synthetic/InterSIM/ref_values/sigma.protein_survival_BRCA.csv

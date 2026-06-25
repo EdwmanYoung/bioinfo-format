@@ -1,0 +1,74 @@
+Level	Gene	Alterations	Cancer Types
+Px1	ABL1	BCR-ABL1 Fusion	Acute Leukemias of Ambiguous Lineage
+Px1	ABL1	BCR-ABL1 Fusion	B-Lymphoblastic Leukemia/Lymphoma
+Px1	ABL1	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	ABL2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	ASXL1	Oncogenic Mutations	Acute Myeloid Leukemia
+Px1	ASXL1	Oncogenic Mutations	Chronic Myelomonocytic Leukemia
+Px1	ASXL1	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	ASXL1	Oncogenic Mutations	Primary Myelofibrosis
+Px1	CALR	Oncogenic Mutations	Essential Thrombocythemia
+Px1	CALR	Oncogenic Mutations	Primary Myelofibrosis
+Px1	CBFB	CBFB-MYH11 Fusion	Acute Myeloid Leukemia
+Px1	CBL	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	CEBPA	R300G, bZIP Region In-Frame Deletions, bZIP Region In-Frame Insertions	Acute Myeloid Leukemia
+Px1	CEBPA	R300G, bZIP Region In-Frame Deletions, bZIP Region In-Frame Insertions	AML with Biallelic Mutations of CEBPA
+Px1	CRLF2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	CSF1R	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	DEK	DEK-NUP214 Fusion	Acute Myeloid Leukemia
+Px1	EPOR	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	EZH2	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	EZH2	Oncogenic Mutations	Primary Myelofibrosis
+Px1	FGFR3	IGH-FGFR3 Fusion	Plasma Cell Myeloma
+Px1	FLT3	Internal tandem duplication	Acute Myeloid Leukemia
+Px1	JAK2	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	JAK2	V617F	Primary Myelofibrosis
+Px1	KIT	Oncogenic Mutations	AML with t(8;21)(q22;q22.1);RUNX1-RUNX1T1
+Px1	KMT2A	Fusions	Acute Leukemias of Ambiguous Lineage
+Px1	KMT2A	Fusions	B-Lymphoblastic Leukemia/Lymphoma
+Px1	NPM1	Oncogenic Mutations	Acute Myeloid Leukemia
+Px1	NRAS	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	NSD2	IGH-NSD2 Fusion	Plasma Cell Myeloma
+Px1	PDGFRB	Fusions	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like
+Px1	RARA	Fusions	APL with PML-RARA
+Px1	RUNX1	ETV6-RUNX1 Fusion	B-Lymphoblastic Leukemia/Lymphoma
+Px1	RUNX1	Oncogenic Mutations	Acute Myeloid Leukemia
+Px1	RUNX1	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	RUNX1	RUNX1-RUNX1T1 Fusion	Acute Myeloid Leukemia
+Px1	SF3B1	Oncogenic Mutations	MDS/MPN with Ring Sideroblasts and Thrombocytosis
+Px1	SF3B1	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	SRSF2	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	SRSF2	Oncogenic Mutations	Primary Myelofibrosis
+Px1	TP53	Deletion	Plasma Cell Myeloma
+Px1	TP53	Oncogenic Mutations	Acute Myeloid Leukemia
+Px1	TP53	Oncogenic Mutations	AML with Myelodysplasia-Related Changes
+Px1	TP53	Oncogenic Mutations	Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma
+Px1	TP53	Oncogenic Mutations	Essential Thrombocythemia
+Px1	TP53	Oncogenic Mutations	Myelodysplastic Syndromes
+Px1	TP53	Oncogenic Mutations	Myeloproliferative Neoplasms
+Px1	TP53	Oncogenic Mutations	Primary Myelofibrosis
+Px1	TP53	Oncogenic Mutations	Therapy-Related Myeloid Neoplasms
+Px1	TP63	Fusions	Anaplastic Large-Cell Lymphoma ALK Negative
+Px2	ASXL1	Oncogenic Mutations	Polycythemia Vera
+Px2	CCND1	IGH-CCND1 Fusion	Plasma Cell Myeloma
+Px2	CCND3	IGH-CCND3 Fusion	Plasma Cell Myeloma
+Px2	EZH2	Oncogenic Mutations	Essential Thrombocythemia
+Px2	IDH1	Oncogenic Mutations	Primary Myelofibrosis
+Px2	IDH2	Oncogenic Mutations	Essential Thrombocythemia
+Px2	IDH2	Oncogenic Mutations	Polycythemia Vera
+Px2	IDH2	Oncogenic Mutations	Primary Myelofibrosis
+Px2	MAF	IGH-MAF Fusion	Plasma Cell Myeloma
+Px2	MAFB	IGH-MAFB Fusion	Plasma Cell Myeloma
+Px2	MPL	W515K, W515L	Primary Myelofibrosis
+Px2	SF3B1	Oncogenic Mutations	Essential Thrombocythemia
+Px2	SH2B3	Oncogenic Mutations	Essential Thrombocythemia
+Px2	SRSF2	Oncogenic Mutations	Polycythemia Vera
+Px2	U2AF1	Oncogenic Mutations	Essential Thrombocythemia
+Px2	WT1	Oncogenic Mutations	Acute Myeloid Leukemia
+Px3	CXCR4	Oncogenic Mutations	Lymphoplasmacytic Lymphoma
+Px3	DUSP22	Fusions	Anaplastic Large-Cell Lymphoma ALK Negative
+Px3	FBXW7	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Px3	IKZF1	Deletion	B-Lymphoblastic Leukemia/Lymphoma
+Px3	MYD88	L265P	Lymphoplasmacytic Lymphoma
+Px3	NOTCH1	Oncogenic Mutations	T-Lymphoblastic Leukemia/Lymphoma
+Px3	TP53	Oncogenic Mutations	Mantle Cell Lymphoma

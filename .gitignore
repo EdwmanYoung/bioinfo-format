@@ -1,0 +1,77 @@
+# Test Dataset .gitignore
+# Strategy: track small text-based files for rapid inspection;
+# ignore large binary/compressed files that can be re-downloaded.
+
+# --- Compressed archives (re-downloadable) ---
+*.gz
+*.zip
+*.tar
+*.bz2
+*.xz
+*.7z
+
+# --- Binary serialized objects ---
+*.pkl
+*.pickle
+*.rda
+*.rds
+*.RData
+*.Rhistory
+
+# --- Binary indexed signal/alignment files ---
+*.bw
+*.bigWig
+*.bigBed
+*.bam
+*.bai
+*.cram
+*.crai
+
+# --- Binary variant files ---
+*.bcf
+*.csi
+*.tbi
+
+# --- Illumina raw data ---
+*.idat
+
+# --- HDF5 ---
+*.h5
+*.hdf5
+
+# --- Excel (binary) ---
+*.xlsx
+*.xls
+*.xlsm
+
+# --- Mass spec raw/processed ---
+*.mzML
+*.mzXML
+*.raw
+*.d
+
+# --- BIOM HDF5 variant ---
+*.biom
+
+# --- Jupyter checkpoints ---
+.ipynb_checkpoints/
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude local settings ---
+.claude/
+
+# --- Individual files exceeding GitHub 100 MB limit (re-downloadable) ---
+data/02_epigenetics/chipatlas/chipatlas_experimentList.tsv
+data/06_multiomics/mlomics_pancancer/Pan-cancer_mRNA.csv
+data/08_biostatistics/cdc_nchs/cdc_brfss_health_indicators.csv
+data/09_microbiome/mgnify_human_gut/mgnify_human_gut_v2.0.2_genomes_metadata.tsv
+
+# --- Temporary files ---
+*.tmp
+*.swp
+*.swo
+*~

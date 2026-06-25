@@ -1,0 +1,11 @@
+sample_id	condition	group
+Series1_NHBE_Mock_1	Mock	NHBE_Mock
+Series1_NHBE_Mock_2	Mock	NHBE_Mock
+Series1_NHBE_Mock_3	Mock	NHBE_Mock
+Series1_NHBE_SARS-CoV-2_1	SARS_CoV_2	NHBE_SARS_CoV_2
+Series1_NHBE_SARS-CoV-2_2	SARS_CoV_2	NHBE_SARS_CoV_2
+Series1_NHBE_SARS-CoV-2_3	SARS_CoV_2	NHBE_SARS_CoV_2
+Series9_NHBE_Mock_1	Mock	NHBE_Mock
+Series9_NHBE_Mock_2	Mock	NHBE_Mock
+Series9_NHBE_Mock_3	Mock	NHBE_Mock
+Series9_NHBE_Mock_4	Mock	NHBE_Mock
