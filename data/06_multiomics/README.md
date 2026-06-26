@@ -2,9 +2,9 @@
 
 ## 目录概览
 
-本目录包含多组学整合测试数据集，涵盖 TCGA BRCA、MLOmics 泛癌、CancerMOBI-Bench 基准数据集，来源于 TCGA (NCI GDC)、MLOmics (GitHub)、CancerMOBI-Bench (Zenodo)。
+本目录包含多组学整合测试数据集，涵盖 TCGA BRCA、MLOmics 泛癌、CancerMOBI-Bench 基准数据集、COPD 多组学，来源于 TCGA (NCI GDC)、MLOmics (GitHub)、CancerMOBI-Bench (Zenodo)、wangzlab/COPD_multiomics (GitHub)。
 
-**文件总数**: 63 | **总大小**: ~738 MB | **项目数**: 5
+**文件总数**: 93 | **总大小**: ~770 MB | **项目数**: 6
 
 ### 目录结构
 
@@ -19,7 +19,8 @@
 ├── cancermobi_intersim_ref_values/    (10 files — InterSIM reference)
 ├── cancermobi_bk_set/                 (9 files — Background knowledge)
 ├── cancermobi_string_ppi/             (1 file — STRING PPI)
-└── breast_tcga_rda/                   (1 file — R data)
+├── breast_tcga_rda/                   (1 file — R data)
+└── copd_multiomics/                   (30 files — COPD multi-omics)
 ```
 
 ---
@@ -142,6 +143,27 @@
 |------|------|------|
 | `breast_tcga_rda/breast.TCGA.rda` | 0.7 MB | R 二进制数据 (TCGA 乳腺多组学) |
 
+### 项目 8: COPD 多组学 (气道微生物-宿主互作)
+**文件夹**: `copd_multiomics/`  
+**来源**: wangzlab/COPD_multiomics | **参考**: Yan et al. 2022 *Nature Microbiology*
+
+| 子目录 | 文件数 | 说明 |
+|------|--------|------|
+| `copd_multiomics/metagenome/` | 3 | 气道宏基因组: 物种分类 (4,835), KO功能 (6,679), KEGG模块 (463) |
+| `copd_multiomics/transcriptome/` | 4 | 宿主转录组: 表达计数 (22,434), WGCNA模块 (498) |
+| `copd_multiomics/proteome/` | 3 | 痰液+血清蛋白组 (282 蛋白 × 59 样本) |
+| `copd_multiomics/metabolome/` | 6 | 代谢组: 原始+标准化丰度 (~1,670), WGCNA模块 (129) |
+| `copd_multiomics/integration/` | 13 | 多组学整合: WGCNA eigengene, KEGG模块得分, GMT/GCT |
+| `copd_multiomics/metadata.txt` | 1 | 样本元数据 (135 样本 × 22 临床变量) |
+
+| 属性 | 值 |
+|------|------|
+| **物种** | Human (Homo sapiens) |
+| **疾病** | COPD (慢性阻塞性肺疾病) |
+| **样本数** | 135 (宏基因组), 130 (转录组), 59 (蛋白组), 129 (代谢组) |
+| **平台** | 宏基因组 (Illumina), LC-MS (代谢组), DIA-MS (蛋白组) |
+| **格式** | TSV (tab分隔), GCT, GMT, KEG |
+
 ---
 
 ## 二、按来源汇总
@@ -150,18 +172,21 @@
 |------|----------|--------|------|
 | MLOmics | tcga_brca_standalone, mlomics_pancancer | 8 | ~412 MB |
 | CancerMOBI-Bench | cancermobi_* (5 folders) | 54 | ~325 MB |
+| wangzlab/COPD | copd_multiomics | 30 | ~32 MB |
 | 其他 | breast_tcga_rda | 1 | ~0.7 MB |
 
 ## 三、数据模态分布
 
 | 模态 | 所在项目 |
 |------|---------|
-| mRNA 表达 | tcga_brca, mlomics_pancancer, cancermobi_synthetic |
+| mRNA 表达 | tcga_brca, mlomics_pancancer, cancermobi_synthetic, copd_multiomics |
 | miRNA 表达 | tcga_brca, mlomics_pancancer |
-| 蛋白表达 (RPPA) | tcga_brca |
+| 蛋白表达 | tcga_brca (RPPA), copd_multiomics (DIA-MS, 痰液+血清) |
 | DNA 甲基化 | cancermobi_tcga (CpG 映射), cancermobi_synthetic |
 | CNV + SNV | cancermobi_tcga (drug response PKL) |
-| 临床/生存 | tcga_brca, cancermobi_bk_set |
+| 宏基因组 | copd_multiomics (物种分类 + KEGG功能) |
+| 代谢组 | copd_multiomics (LC-MS, ~1,670 特征) |
+| 临床/生存 | tcga_brca, cancermobi_bk_set, copd_multiomics |
 | 药物反应 | cancermobi_tcga |
 | 背景知识 | cancermobi_bk_set (CGI + CIViC + OncoKB) |
 | PPI 网络 | cancermobi_string_ppi |
@@ -172,7 +197,10 @@
 |------|------|------|
 | CSV (逗号) | tcga_brca (mrna, mirna, clinical) | 标准 CSV |
 | CSV (空格) | tcga_brca (protein, subtype) | 空格分隔 |
-| TSV | cancermobi_tcga (sample_info, bk_set) | tab 分隔 |
+| TSV | cancermobi_tcga (sample_info, bk_set), copd_multiomics | tab 分隔 |
+| GCT | copd_multiomics (integration) | Gene Cluster Text v1.2 |
+| GMT | copd_multiomics (integration) | Gene Matrix Transposed (基因集) |
+| KEG | copd_multiomics (integration) | KEGG KO 层级 Markup |
 | Python pickle | cancermobi_tcga (drug_response) | pickle 协议4, 含 dict |
 | R data (.rda) | breast_tcga_rda | R 二进制格式 |
 
@@ -191,12 +219,17 @@
 ### 生物标志物
 - **cancermobi_bk_set** — CIViC + OncoKB + CGI 已知生物标志物
 
+### COPD 多组学整合
+- **copd_multiomics** — MetaG→MetaB→HostT→HostP 链式中介分析
+- **copd_multiomics/integration** — WGCNA 共表达模块, KEGG 功能富集 (GSEA), random forest
+
 ## 六、已知限制
 
-- **来源分离**: tcga_brca_standalone + mlomics_pancancer 来自 MLOmics; cancermobi_* 来自 CancerMOBI-Bench (不同预处理管道, 不可直接合并)
-- **样本量差异**: tcga_brca mRNA/miRNA 988 vs 蛋白 379
+- **来源分离**: tcga_brca_standalone + mlomics_pancancer 来自 MLOmics; cancermobi_* 来自 CancerMOBI-Bench; copd_multiomics 来自 wangzlab (不同预处理管道, 不可直接合并)
+- **样本量差异**: tcga_brca mRNA/miRNA 988 vs 蛋白 379; COPD 蛋白组仅 59 样本
 - **Pickle 依赖**: cancermobi drug response PKL 需 Python 读取
 - **R data**: breast.TCGA.rda 需 R 环境加载
+- **COPD 设计**: 横截面, 无法推断因果关系 (mediation 仅统计关联)
 
 ## 七、数据来源参考
 
@@ -204,6 +237,7 @@
 |------|------|----------|
 | [MLOmics](https://github.com/SxZhangMaker/MLOmics) | `https://github.com/SxZhangMaker/MLOmics` | tcga_brca_standalone, mlomics_pancancer |
 | [CancerMOBI-Bench](https://zenodo.org/records/17993142) | `https://zenodo.org/api/records/17993142/files/data.zip/content` | cancermobi_* (5 folders) |
+| [COPD_multiomics](https://github.com/wangzlab/COPD_multiomics) | `https://github.com/wangzlab/COPD_multiomics` | copd_multiomics |
 | [TCGA (NCI GDC)](https://portal.gdc.cancer.gov/) | `https://portal.gdc.cancer.gov/` | 原始数据来源 |
 
 ### 各项目完整下载链接
@@ -214,6 +248,9 @@ https://github.com/SxZhangMaker/MLOmics
 
 # CancerMOBI-Bench
 https://zenodo.org/api/records/17993142/files/data.zip/content
+
+# COPD Multi-Omics (Yan et al. 2022)
+https://github.com/wangzlab/COPD_multiomics
 
 # TCGA 原始数据
 https://portal.gdc.cancer.gov/
@@ -283,10 +320,51 @@ mkdir -p breast_tcga_rda
 # 备选: 从 mixOmics GitHub 下载原始 R 数据
 curl -L -o "breast_tcga_rda/breast.TCGA.rda" \
   "https://github.com/mixOmicsTeam/mixOmics/raw/master/data/breast.TCGA.rda"
+
+# COPD 多组学 (Yan et al. 2022, Nature Microbiology)
+# 详⻅ copd_multiomics/README.md 中的完整下载命令
+BASE="https://raw.githubusercontent.com/wangzlab/COPD_multiomics/main"
+mkdir -p copd_multiomics/{metagenome,transcriptome,proteome,metabolome,integration}
+
+# 核心数据集 (5-Datasets/)
+curl -L -o "copd_multiomics/metadata.txt" "$BASE/5-Datasets/metadata.txt"
+curl -L -o "copd_multiomics/metagenome/taxonomy.txt" "$BASE/5-Datasets/taxonomy.txt"
+curl -L -o "copd_multiomics/metagenome/metagenome.txt" "$BASE/5-Datasets/metagenome.txt"
+curl -L -o "copd_multiomics/metagenome/metagenome_module.txt" "$BASE/5-Datasets/metagenome_module.txt"
+curl -L -o "copd_multiomics/transcriptome/transcriptome_count.txt" "$BASE/5-Datasets/transcriptome_count.txt"
+curl -L -o "copd_multiomics/transcriptome/transcriptome_module.txt" "$BASE/5-Datasets/transcriptome_module.txt"
+curl -L -o "copd_multiomics/transcriptome/transcriptome_module_assign.txt" "$BASE/5-Datasets/transcriptome_module_assign.txt"
+curl -L -o "copd_multiomics/transcriptome/HostT_name_mapping.txt" "$BASE/5-Datasets/HostT_name_mapping.txt"
+curl -L -o "copd_multiomics/proteome/serum_proteome.txt" "$BASE/5-Datasets/serum_proteome.txt"
+curl -L -o "copd_multiomics/proteome/sputum_proteome.txt" "$BASE/5-Datasets/sputum_proteome.txt"
+curl -L -o "copd_multiomics/proteome/protein_information.txt" "$BASE/5-Datasets/protein_information.txt"
+curl -L -o "copd_multiomics/metabolome/metabolome_intensity.txt" "$BASE/5-Datasets/metabolome_intensity.txt"
+curl -L -o "copd_multiomics/metabolome/metabolome_normalized.txt" "$BASE/5-Datasets/metabolome_normalized.txt"
+curl -L -o "copd_multiomics/metabolome/metabolome_module.txt" "$BASE/5-Datasets/metabolome_module.txt"
+curl -L -o "copd_multiomics/metabolome/metabolome_module_assign.txt" "$BASE/5-Datasets/metabolome_module_assign.txt"
+curl -L -o "copd_multiomics/metabolome/MetaB_name_mapping.txt" "$BASE/5-Datasets/MetaB_name_mapping.txt"
+curl -L -o "copd_multiomics/metabolome/compound_information.txt" "$BASE/5-Datasets/compound_information.txt"
+
+# 整合数据集 (4-Multi-Omic Integration/datasets/)
+INTEG="https://raw.githubusercontent.com/wangzlab/COPD_multiomics/main/4-Multi-Omic%20Integration/datasets"
+curl -L -o "copd_multiomics/integration/metadata.txt" "$INTEG/metadata.txt"
+curl -L -o "copd_multiomics/integration/1_hostT.module_eigengene.txt" "$INTEG/1_hostT.module_eigengene.txt"
+curl -L -o "copd_multiomics/integration/1_metaB.module_assign.txt" "$INTEG/1_metaB.module_assign.txt"
+curl -L -o "copd_multiomics/integration/1_metaB.module_eigengene.txt" "$INTEG/1_metaB.module_eigengene.txt"
+curl -L -o "copd_multiomics/integration/1_metagenome-scores.gct" "$INTEG/1_metagenome-scores.gct"
+curl -L -o "copd_multiomics/integration/bin_membership.txt" "$INTEG/bin_membership.txt"
+curl -L -o "copd_multiomics/integration/bin_species.txt" "$INTEG/bin_species.txt"
+curl -L -o "copd_multiomics/integration/cmbd2metabo.txt" "$INTEG/cmpd2metabo.txt"
+curl -L -o "copd_multiomics/integration/KEGG_modules.gmt" "$INTEG/KEGG_modules.gmt"
+curl -L -o "copd_multiomics/integration/KEGG_modules.tab" "$INTEG/KEGG_modules.tab"
+curl -L -o "copd_multiomics/integration/ko01000.keg" "$INTEG/ko01000.keg"
+curl -L -o "copd_multiomics/integration/pathway.gmt" "$INTEG/pathway.gmt"
+curl -L -o "copd_multiomics/integration/protein_info.txt" "$INTEG/protein_info.txt"
 ```
 
 ## 九、更新日志
 
-- **2025-06-25**: 数据文件按来源归入 7 个项目文件夹 (tcga_brca, mlomics_pancancer, cancermobi_* ×5, breast_tcga_rda)
+- **2026-06-26**: 新增 COPD 多组学数据集 (wangzlab/COPD_multiomics, 30 文件, ~32 MB)
+- **2025-06-25**: 数据文件按来源归入 7 个项目文件夹
 - **2025-06-25**: 确认 Pan-cancer mRNA 3,217 基因为正确版本
 - **首次创建**: 下载多组学整合测试文件
